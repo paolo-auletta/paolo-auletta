@@ -1,6 +1,8 @@
-[//]: # <a href="https://paolo.sh">
-[//]: #  <img src="assets/giant-night.svg?v=4" width="100%" alt="A night sky over a ridge of pines, drawn in ASCII. Two blue eyes look out from the dark hills and now and then sweep a searchlight across the stars." />
-[//]: # </a>
+<!-- 
+<a href="https://paolo.sh">
+  <img src="assets/giant-night.svg?v=4" width="100%" alt="A night sky over a ridge of pines, drawn in ASCII. Two blue eyes look out from the dark hills and now and then sweep a searchlight across the stars." />
+</a>
+-->
 
 ### Ciao, I'm Paolo
 
